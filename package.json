@@ -22,12 +22,12 @@
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@stryker-mutator/core": "10.1.1",
-    "eslint": "10.15.0",
-    "fast-check": "4.10.3",
-    "knip": "6.46.1",
-    "prettier": "3.10.1",
-    "typescript": "5.9.3",
-    "typescript-eslint": "8.73.0"
+    "eslint": "10.16.0",
+    "fast-check": "4.11.0",
+    "knip": "6.51.0",
+    "prettier": "3.10.2",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0"
   },
   "overrides": {
     "@stryker-mutator/core": {
